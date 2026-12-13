@@ -1,0 +1,15 @@
+{
+  "name": "smart-greenhouse-iot-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless AWS IoT platform for smart greenhouse monitoring and remote control.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix infra && npm install --prefix frontend",
+    "build": "npm run build --prefix backend && npm run build --prefix infra && npm run build --prefix frontend",
+    "synth": "npm run synth --prefix infra",
+    "device:dry-run": "python3 device/simulator.py --dry-run"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
